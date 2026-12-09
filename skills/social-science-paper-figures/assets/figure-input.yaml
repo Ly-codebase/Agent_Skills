@@ -1,0 +1,23 @@
+# 每个文件记录一张图。根据用户的明确要求和已提供的材料填写。
+# 请求示例：“请用所附数据绘制中文版系数图”或“请用所附数据绘制英文版系数图”。
+figure_type: null  # 填选定的图型，如“系数图”。照片填写“照片”。
+question: null    # 该图回答的一个问题
+language: null    # 必填。用户明确指定的图件语言，zh 为中文版，en 为英文版。
+width: null       # 70 或 140，单位 mm
+source: null      # 完整数据来源，含数据集或统计出版物名称和年份
+
+# 仅数据图使用 data 和 n。data 可给附表路径或直接给列名和数值。
+data: null
+n:
+  value: null
+  unit: null
+uncertainty: null  # CI95、SE、SD 或 none。需要误差线且未指定时用 CI95。
+sort: null         # given 或 descending。固定顺序用 given。
+
+# 仅示意图使用 structure，填写框名和有向连线。
+structure:
+  boxes: []
+  arrows: []  # 每项记录 from、to 和 direction
+
+# 仅照片使用 photo_file，填写输入原始图像文件路径。
+photo_file: null
